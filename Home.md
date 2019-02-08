@@ -21,6 +21,3 @@ pip install -r requirements.txt --no-index --user
 ```
 
 Go-kit is developed and tested on a 64-bit OS X machine.
-
-
-pyesbm is mainly developed on a 64-bit OS X machine. Works well on linux machines too. Not sure about windows.
