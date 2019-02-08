@@ -23,30 +23,4 @@ pip install -r requirements.txt --no-index --user
 Go-kit is developed and tested on a 64-bit OS X machine.
 
 
-
-##Update repo for latest changes:
-```
-$ hg pull
-$ hg update && hg branch devel
-
-```
-
-
-
-# Installing stuff
-##Python and libraries##
-* sudo yum install python (teted on version 2.7 )
-* Most libraries have backward compatibility with import future. 
-##Required:
-* pip install biopython
-* pip install mdtraj
-* pip install Cython --install-option="--no-cython-compile" (needed only for mdtraj)
-* pip install matplotlib
-
-```
-$ cd /path/to/folder/
-$ hg clone https://nsridhar@bitbucket.org/nsridhar/pyesbm
-$ hg update && hg branch devel
-```
-
 pyesbm is mainly developed on a 64-bit OS X machine. Works well on linux machines too. Not sure about windows.
