@@ -1,4 +1,4 @@
-# Go-kit: A set of python tools that assist setup of simulations of proteins with various flavours of Go-like Models for GROMACS and OPTIM runs. 
+# Go-kit: A Tool for Enabling Energy Landscape Explorations of Proteins
 
 ### What flavours are included:
 * Standard cut-off based CA 
